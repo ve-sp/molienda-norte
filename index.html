@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molienda Norte · Café de especialidad en Villa Crespo</title>
+  <meta name="description" content="Café de especialidad tostado por nosotros en lotes chicos, pastelería propia de cada mañana y brunch los fines de semana. Una esquina de Villa Crespo, CABA. Lun a Vie 8–20 h, Sáb y Dom 9–20 h.">
+  <meta name="theme-color" content="#85261A">
+  <link rel="canonical" href="https://moliendanorte.com.ar/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Molienda Norte">
+  <meta property="og:title" content="Molienda Norte · Café de especialidad en Villa Crespo">
+  <meta property="og:description" content="Tostamos en lotes chicos, horneamos cada mañana y los findes hay brunch. Te esperamos en la esquina.">
+  <meta property="og:url" content="https://moliendanorte.com.ar/">
+  <meta property="og:image" content="https://moliendanorte.com.ar/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La barra de Molienda Norte con la máquina de espresso y la vitrina de pastelería">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografías: Archivo (títulos pesados y anchos + texto) · Poiret One (logo y menú) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Poiret+One&display=swap">
+
+  <link rel="preload" as="image" href="img/hero-barra.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- Datos estructurados: reemplazá dirección, teléfono e Instagram junto con las constantes de js/main.js -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Molienda Norte",
+    "description": "Café de especialidad tostado en lotes chicos, pastelería propia y brunch los fines de semana en Villa Crespo.",
+    "url": "https://moliendanorte.com.ar/",
+    "image": "https://moliendanorte.com.ar/img/og-image.jpg",
+    "logo": "https://moliendanorte.com.ar/img/favicon.svg",
+    "telephone": "+5491100000000",
+    "priceRange": "$$",
+    "servesCuisine": ["Café de especialidad", "Pastelería", "Brunch"],
+    "acceptsReservations": "True",
+    "menu": "https://moliendanorte.com.ar/#carta",
+    "foundingDate": "2021",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Julián Álvarez 702",
+      "addressLocality": "Villa Crespo, Ciudad Autónoma de Buenos Aires",
+      "addressRegion": "CABA",
+      "postalCode": "C1414",
+      "addressCountry": "AR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -34.5975,
+      "longitude": -58.4365
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    ],
+    "sameAs": ["https://www.instagram.com/moliendanorte.cafe/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="logo" href="#inicio" aria-label="Molienda Norte, volver al inicio">
+        <span class="logo__a">Molienda</span><span class="logo__b">Norte</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Principal">
+        <ul>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#cafe">El café</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#brunch">Brunch</a></li>
+          <li><a href="#en-casa">En casa</a></li>
+          <li><a href="#visitanos">Visitanos</a></li>
+        </ul>
+      </nav>
+
+      <a class="nav__cta js-reserva" href="#visitanos">Reservá tu mesa</a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menú">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú mobile -->
+  <div class="mobile-menu" id="menu-mobile" hidden>
+    <nav aria-label="Menú mobile">
+      <ol class="mobile-menu__list">
+        <li><a href="#historia"><span>01</span>Historia</a></li>
+        <li><a href="#cafe"><span>02</span>El café</a></li>
+        <li><a href="#carta"><span>03</span>Carta</a></li>
+        <li><a href="#brunch"><span>04</span>Brunch</a></li>
+        <li><a href="#en-casa"><span>07</span>En casa</a></li>
+        <li><a href="#visitanos"><span>08</span>Visitanos</a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--rosa js-reserva" href="#visitanos">Reservá tu mesa</a>
+      <p class="mobile-menu__hours">Lun a Vie 8–20 h · Sáb y Dom 9–20 h</p>
+    </div>
+  </div>
+
+  <main id="contenido">
+
+    <!-- ========== HERO · cereza | verde ========== -->
+    <section class="split split--hero" id="inicio" aria-labelledby="hero-title">
+      <div class="pane pane--cereza hero__main">
+        <div class="hero__meta">
+          <span>Villa Crespo · Buenos Aires</span>
+          <span>Desde 2021</span>
+        </div>
+        <h1 class="display hero__title" id="hero-title">
+          <span class="hero__w1">Café</span>
+          <span class="hero__w2">tostado</span>
+          <span class="hero__w2">a la vuelta</span>
+          <span class="hero__w2">de casa.</span>
+        </h1>
+      </div>
+
+      <div class="pane pane--verde hero__side">
+        <figure class="hero__media media duo duo--cereza">
+          <img src="img/hero-barra.jpg" width="2400" height="1350" fetchpriority="high" decoding="async"
+               alt="La barra de Molienda Norte a la mañana: la máquina de espresso, tazas apiladas y la vitrina con medialunas, con luz que entra por el ventanal.">
+        </figure>
+
+        <p class="status" id="estado-hoy" aria-live="polite">
+          <span class="status__dot" aria-hidden="true"></span>
+          <span class="status__text">Lun a Vie 8–20 h · Sáb y Dom 9–20 h</span>
+        </p>
+        <p class="hero__lead">Lotes chicos, medialunas de esta mañana y una barra donde siempre entra uno más.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--crema" href="#carta">Ver la carta</a>
+          <a class="btn btn--line js-como-llegar" href="https://www.google.com/maps/dir/?api=1&amp;destination=Juli%C3%A1n%20%C3%81lvarez%20702%2C%20Villa%20Crespo%2C%20CABA" target="_blank" rel="noopener">Cómo llegar <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 01 · HISTORIA · verde | rosa ========== -->
+    <section class="split split--historia" id="historia" aria-labelledby="historia-title">
+      <div class="pane pane--verde historia__visual">
+        <p class="eyebrow" data-reveal><span>01</span> Nuestra historia</p>
+        <h2 class="display section-title historia__title" id="historia-title" data-reveal>Dos hermanos, una esquina.</h2>
+        <figure class="historia__media media duo duo--verde" data-reveal>
+          <img src="img/historia-hermanos.jpg" width="1200" height="1500" loading="lazy" decoding="async"
+               alt="Nicolás y Joaquín, los dos hermanos fundadores, junto a la tostadora de café en el fondo del local.">
+        </figure>
+      </div>
+
+      <div class="pane pane--rosa historia__text">
+        <div class="prose" data-reveal>
+          <p class="prose__lead">Somos Nicolás y Joaquín. Pasamos años detrás de barras ajenas hasta que, en 2021, encontramos este local chico con ventanal sobre la vereda y lugar justo para una barra larga.</p>
+          <p>Tostamos al fondo, en una máquina de cinco kilos, dos veces por semana. Lotes chicos, para que el café que tomás nunca tenga más de quince días de tostado.</p>
+          <p>La pastelería sale de nuestro horno cada mañana, antes de abrir. Lo que no se vende en el día no vuelve a la vitrina.</p>
+          <p>Y el resto lo pone el barrio: los que vienen con la compu, los que pasan apurados por un cortado y los que ya no piden, porque sabemos qué toman.</p>
+        </div>
+
+        <dl class="facts" data-reveal>
+          <div><dt>Tostamos</dt><dd>2×</dd><dd class="facts__sub">por semana</dd></div>
+          <div><dt>Horneamos</dt><dd>6 h</dd><dd class="facts__sub">todos los días</dd></div>
+          <div><dt>En la barra</dt><dd>3</dd><dd class="facts__sub">orígenes que rotan</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ========== 02 · EL CAFÉ · cereza / crema ========== -->
+    <section class="stack" id="cafe" aria-labelledby="cafe-title">
+      <div class="pane pane--cereza stack__top cafe__top">
+        <p class="eyebrow" data-reveal><span>02</span> El café</p>
+        <div class="cafe__head">
+          <h2 class="display section-title" id="cafe-title" data-reveal>Lo que hay en la tostadora.</h2>
+          <p class="section-intro" data-reveal>Los orígenes cambian con las cosechas y con lo que nos entusiasma probar. Estos tres están en la barra y en bolsa este mes.</p>
+        </div>
+      </div>
+
+      <div class="pane pane--crema stack__bottom">
+        <div class="origins">
+          <article class="origin origin--verde" data-reveal>
+            <p class="origin__num">A</p>
+            <h3 class="origin__name">Colombia</h3>
+            <p class="origin__region">Huila · 1.750 msnm</p>
+            <ul class="origin__notes" aria-label="Notas de cata">
+              <li>Panela</li><li>Mandarina</li><li>Cacao</li>
+            </ul>
+            <dl class="origin__data">
+              <div><dt>Proceso</dt><dd>Lavado</dd></div>
+              <div><dt>Variedad</dt><dd>Caturra y Castillo</dd></div>
+              <div><dt>Tueste</dt><dd>Medio claro</dd></div>
+            </dl>
+            <p class="origin__method"><span>Lo recomendamos en</span> V60 o Kalita. Dulce, redondo, para todos los días.</p>
+          </article>
+
+          <article class="origin origin--rosa" data-reveal style="--d:100ms">
+            <p class="origin__num">B</p>
+            <h3 class="origin__name">Etiopía</h3>
+            <p class="origin__region">Guji · 2.100 msnm</p>
+            <ul class="origin__notes" aria-label="Notas de cata">
+              <li>Arándano</li><li>Jazmín</li><li>Durazno</li>
+            </ul>
+            <dl class="origin__data">
+              <div><dt>Proceso</dt><dd>Natural</dd></div>
+              <div><dt>Variedad</dt><dd>Heirloom</dd></div>
+              <div><dt>Tueste</dt><dd>Claro</dd></div>
+            </dl>
+            <p class="origin__method"><span>Lo recomendamos en</span> Chemex o Aeropress. Frutado y floral; probalo sin nada.</p>
+          </article>
+
+          <article class="origin origin--cereza" data-reveal style="--d:200ms">
+            <p class="origin__num">C</p>
+            <h3 class="origin__name">Brasil</h3>
+            <p class="origin__region">Sul de Minas · 1.200 msnm</p>
+            <ul class="origin__notes" aria-label="Notas de cata">
+              <li>Avellana</li><li>Chocolate con leche</li><li>Caramelo</li>
+            </ul>
+            <dl class="origin__data">
+              <div><dt>Proceso</dt><dd>Natural</dd></div>
+              <div><dt>Variedad</dt><dd>Bourbon amarillo</dd></div>
+              <div><dt>Tueste</dt><dd>Medio</dd></div>
+            </dl>
+            <p class="origin__method"><span>Lo recomendamos en</span> espresso o moka. Es la base de nuestro flat white.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 03 · LA CARTA · verde / cereza ========== -->
+    <section class="stack" id="carta" aria-labelledby="carta-title">
+      <div class="pane pane--verde stack__top carta__top">
+        <p class="eyebrow" data-reveal><span>03</span> La carta</p>
+        <h2 class="display section-title section-title--xl" id="carta-title" data-reveal>Para quedarse.</h2>
+      </div>
+
+      <div class="pane pane--cereza stack__bottom carta__bottom">
+        <!-- Destacados: columnas desfasadas con parallax -->
+        <div class="stagger" aria-label="Destacados de la carta">
+          <div class="stagger__col" data-speed="-0.06">
+            <article class="pcard" data-reveal>
+              <figure class="pcard__img media" style="--ar:9/11"><img src="img/flat-white.jpg" width="900" height="1100" loading="lazy" decoding="async" alt="Flat white con latte art en una taza de cerámica, visto desde arriba."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Flat white</h3>
+                <p class="pcard__desc">El de la casa, con nuestro Brasil.</p>
+                <p class="pcard__price" data-precio="flat-white">$ 5.600</p>
+              </div>
+            </article>
+            <article class="pcard" data-reveal>
+              <figure class="pcard__img media"><img src="img/medialunas.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Medialunas de manteca recién horneadas sobre una bandeja."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Medialunas</h3>
+                <p class="pcard__desc">Las de siempre, recién salidas.</p>
+                <p class="pcard__price" data-precio="medialuna">$ 2.100</p>
+              </div>
+            </article>
+          </div>
+          <div class="stagger__col" data-speed="0.08">
+            <article class="pcard" data-reveal style="--d:80ms">
+              <figure class="pcard__img media"><img src="img/roll-canela.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Roll de canela con glaseado de queso crema."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Roll de canela</h3>
+                <p class="pcard__desc">Con cardamomo. Sale a las 10.</p>
+                <p class="pcard__price" data-precio="roll-canela">$ 5.400</p>
+              </div>
+            </article>
+            <article class="pcard" data-reveal style="--d:80ms">
+              <figure class="pcard__img media" style="--ar:9/11"><img src="img/cold-brew.jpg" width="900" height="1100" loading="lazy" decoding="async" alt="Vaso de cold brew con hielo sobre la barra."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Cold brew</h3>
+                <p class="pcard__desc">Dieciocho horas en frío.</p>
+                <p class="pcard__price" data-precio="cold-brew">$ 6.500</p>
+              </div>
+            </article>
+          </div>
+          <div class="stagger__col" data-speed="-0.02">
+            <article class="pcard" data-reveal style="--d:160ms">
+              <figure class="pcard__img media" style="--ar:9/11"><img src="img/palta-toast.jpg" width="900" height="1100" loading="lazy" decoding="async" alt="Tostón de masa madre con palta, huevo poché y semillas."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Tostón con palta</h3>
+                <p class="pcard__desc">Masa madre nuestra y huevo poché.</p>
+                <p class="pcard__price" data-precio="palta-toast">$ 13.900</p>
+              </div>
+            </article>
+            <article class="pcard" data-reveal style="--d:160ms">
+              <figure class="pcard__img media"><img src="img/torta-naranja.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Porción de torta húmeda de naranja y almendras."></figure>
+              <div class="pcard__body">
+                <h3 class="pcard__name">Torta de naranja</h3>
+                <p class="pcard__desc">Con almendras, sin TACC.</p>
+                <p class="pcard__price" data-precio="torta-naranja">$ 5.200</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Carta completa con pestañas -->
+        <div class="tabs" data-reveal>
+          <div class="tabs__head">
+            <h3 class="tabs__title">La carta completa</h3>
+            <p class="tabs__intro">Leche de avena o de almendras, +$&nbsp;800.</p>
+          </div>
+          <div class="tabs__list" role="tablist" aria-label="Categorías de la carta">
+            <button class="tabs__tab" role="tab" type="button" id="tab-cafe" data-cat="cafe" aria-selected="true" aria-controls="carta-panel">Café</button>
+            <button class="tabs__tab" role="tab" type="button" id="tab-pasteleria" data-cat="pasteleria" aria-selected="false" aria-controls="carta-panel" tabindex="-1">Pastelería</button>
+            <button class="tabs__tab" role="tab" type="button" id="tab-brunch" data-cat="brunch" aria-selected="false" aria-controls="carta-panel" tabindex="-1">Brunch</button>
+            <button class="tabs__tab" role="tab" type="button" id="tab-sintacc" data-cat="sintacc" aria-selected="false" aria-controls="carta-panel" tabindex="-1">Sin TACC</button>
+          </div>
+
+          <div class="tabs__panel" id="carta-panel" role="tabpanel" aria-labelledby="tab-cafe" tabindex="0">
+            <p class="tabs__note" id="carta-nota"></p>
+            <ul class="menu-list" id="carta-lista"></ul>
+            <noscript><p class="tabs__note">Pedí la carta impresa en la barra.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 04 · BRUNCH · verde | rosa ========== -->
+    <section class="split split--brunch" id="brunch" aria-labelledby="brunch-title">
+      <div class="pane pane--verde brunch__visual">
+        <p class="eyebrow" data-reveal><span>04</span> Brunch de fin de semana</p>
+        <h2 class="display section-title brunch__title" id="brunch-title" data-reveal>Sábado. Domingo. Sin apuro.</h2>
+        <figure class="brunch__media media" data-reveal>
+          <img src="img/brunch-mesa.jpg" width="1600" height="2000" loading="lazy" decoding="async"
+               alt="Mesa de brunch vista desde arriba: tostada de masa madre con palta y huevo poché, bowl de yogur con granola, medialunas y dos flat whites.">
+        </figure>
+      </div>
+
+      <div class="pane pane--rosa brunch__info">
+        <p class="brunch__lead" data-reveal>Cocina abierta hasta media tarde, pan de masa madre nuestro y huevos de granja de Cañuelas. Venís con hambre, te vas tarde.</p>
+
+        <div class="brunch__combo" data-reveal>
+          <h3 class="brunch__combo-name">Brunch Molienda</h3>
+          <p class="brunch__price"><span data-precio="brunch-molienda">$ 24.500</span> por persona</p>
+          <ul>
+            <li>Una bebida de café o té en hebras</li>
+            <li>Jugo de naranja exprimido</li>
+            <li>Tostón de masa madre con palta y huevo poché</li>
+            <li>Medialuna o chipá</li>
+            <li>Yogur natural con granola de la casa y fruta</li>
+          </ul>
+        </div>
+
+        <dl class="brunch__hours" data-reveal>
+          <div><dt>Sábados y domingos</dt><dd>10 a 15.30 h</dd></div>
+          <div><dt>Reservas</dt><dd>Hasta las 11 h. Después, por orden de llegada.</dd></div>
+        </dl>
+
+        <a class="btn btn--verde js-reserva" href="#visitanos" data-reveal>Reservá para el finde</a>
+      </div>
+    </section>
+
+    <!-- ========== 05 · GALERÍA · cereza | crema ========== -->
+    <section class="split split--galeria" id="galeria" aria-labelledby="galeria-title">
+      <div class="pane pane--cereza galeria__side">
+        <p class="eyebrow" data-reveal><span>05</span> Galería</p>
+        <h2 class="display section-title galeria__title" id="galeria-title" data-reveal>Un día en la esquina.</h2>
+      </div>
+
+      <div class="pane pane--crema galeria__main">
+        <div class="gallery">
+          <figure class="gallery__item g1 media" data-reveal>
+            <img src="img/latte-art.jpg" width="1200" height="1500" loading="lazy" decoding="async"
+                 alt="Flat white con latte art en forma de tulipán, en taza de cerámica sobre la barra de madera.">
+          </figure>
+          <figure class="gallery__item g2 media" data-reveal>
+            <img src="img/pasteleria-vitrina.jpg" width="1500" height="1000" loading="lazy" decoding="async"
+                 alt="Vitrina con medialunas, rolls de canela y porciones de budín recién horneados.">
+          </figure>
+          <figure class="gallery__item g3 media duo duo--verde" data-reveal>
+            <img src="img/local-ventanal.jpg" width="1800" height="1000" loading="lazy" decoding="async"
+                 alt="El local visto desde la vereda: ventanal grande, mesas de madera y la barra al fondo.">
+          </figure>
+          <figure class="gallery__item g4 media duo duo--cereza" data-reveal>
+            <img src="img/barra-espresso.jpg" width="1200" height="1500" loading="lazy" decoding="async"
+                 alt="Barista sirviendo un espresso doble desde la máquina, con el portafiltro en primer plano.">
+          </figure>
+          <figure class="gallery__item g5 media" data-reveal>
+            <img src="img/granos-tostados.jpg" width="1200" height="1200" loading="lazy" decoding="async"
+                 alt="Granos de café recién tostados enfriándose en la bandeja de la tostadora.">
+          </figure>
+          <figure class="gallery__item g6 media duo duo--verde" data-reveal>
+            <img src="img/trabajo-remoto.jpg" width="1500" height="1000" loading="lazy" decoding="async"
+                 alt="Persona trabajando con su laptop junto al ventanal, con un cortado al lado.">
+          </figure>
+          <a class="gallery__ig g7 js-instagram" href="https://www.instagram.com/moliendanorte.cafe/" target="_blank" rel="noopener" data-reveal>
+            <span class="gallery__ig-label">Más en Instagram</span>
+            <span class="gallery__ig-user"><span class="js-ig-handle">@moliendanorte.cafe</span> <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 06 · RESEÑAS · verde / rosa ========== -->
+    <section class="stack" id="resenas" aria-labelledby="resenas-title">
+      <div class="pane pane--verde stack__top resenas__top">
+        <p class="eyebrow" data-reveal><span>06</span> Lo que dicen</p>
+        <div class="resenas__head">
+          <h2 class="display section-title" id="resenas-title" data-reveal>Palabra del barrio.</h2>
+          <a class="link-arrow js-resenas" href="https://www.google.com/maps/search/?api=1&amp;query=Molienda%20Norte%20Villa%20Crespo" target="_blank" rel="noopener" data-reveal>Ver todas en Google <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="pane pane--rosa stack__bottom">
+        <div class="reviews">
+          <article class="review" data-reveal>
+            <header class="review__head">
+              <span class="review__avatar" style="--av:#1E3A2F" aria-hidden="true">C</span>
+              <div>
+                <h3 class="review__name">Camila R.</h3>
+                <p class="review__meta">Reseña de Google · hace 3 semanas</p>
+              </div>
+            </header>
+            <p class="review__stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="review__text">Vengo a trabajar dos o tres veces por semana. Wifi que anda, enchufes en la barra y un flat white que no falla. Ya saben lo que pido antes de que llegue a la caja.</p>
+          </article>
+
+          <article class="review" data-reveal style="--d:100ms">
+            <header class="review__head">
+              <span class="review__avatar" style="--av:#85261A" aria-hidden="true">F</span>
+              <div>
+                <h3 class="review__name">Federico M.</h3>
+                <p class="review__meta">Reseña de Google · hace 1 mes</p>
+              </div>
+            </header>
+            <p class="review__stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="review__text">El brunch del sábado vale la pena. Los huevos con hongos, impecables, y el pan es de ellos. Reservé por WhatsApp y nos guardaron la mesa del ventanal.</p>
+          </article>
+
+          <article class="review" data-reveal style="--d:200ms">
+            <header class="review__head">
+              <span class="review__avatar" style="--av:#1E3A2F" aria-hidden="true">S</span>
+              <div>
+                <h3 class="review__name">Sofía L.</h3>
+                <p class="review__meta">Reseña de Google · hace 2 meses</p>
+              </div>
+            </header>
+            <p class="review__stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="review__text">Compré el Etiopía en grano y me explicaron con paciencia cómo hacerlo en mi Chemex. Nunca había tomado un filtrado así en casa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 07 · CAFÉ EN CASA · cereza / verde ========== -->
+    <section class="stack" id="en-casa" aria-labelledby="en-casa-title">
+      <div class="pane pane--cereza stack__top encasa__top">
+        <div class="encasa__head">
+          <div>
+            <p class="eyebrow" data-reveal><span>07</span> Café en casa</p>
+            <h2 class="display section-title" id="en-casa-title" data-reveal>Llevate la bolsa.</h2>
+            <p class="section-intro" data-reveal>Tostado de esta semana, con la fecha escrita a mano en la etiqueta. Lo molemos para tu método o te lo llevás en grano. Retirás en el local o te lo mandamos por moto dentro de CABA.</p>
+          </div>
+          <figure class="encasa__media media duo duo--cereza" data-reveal>
+            <img src="img/cafe-en-casa-bolsas.jpg" width="1500" height="1000" loading="lazy" decoding="async"
+                 alt="Bolsas de café de Molienda Norte de 250 gramos y 1 kilo sobre el mostrador, con etiquetas escritas a mano.">
+          </figure>
+        </div>
+      </div>
+
+      <div class="pane pane--verde stack__bottom">
+        <div class="bags" id="bolsas">
+          <noscript><p>Escribinos por WhatsApp para pedir café en grano.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 08 · VISITANOS · verde | rosa ========== -->
+    <section class="split split--visitanos" id="visitanos" aria-labelledby="visitanos-title">
+      <div class="pane pane--verde visitanos__info">
+        <p class="eyebrow" data-reveal><span>08</span> Visitanos</p>
+        <h2 class="display section-title" id="visitanos-title" data-reveal>Te esperamos.</h2>
+
+        <address class="visit-block" data-reveal>
+          <h3 class="visit-block__label">Dirección</h3>
+          <p class="visit-block__big js-direccion">Julián Álvarez 702</p>
+          <p>Villa Crespo, CABA. A cuatro cuadras de la estación Malabia (línea B).</p>
+        </address>
+
+        <div class="visit-block" data-reveal>
+          <h3 class="visit-block__label">Horarios</h3>
+          <dl class="hours" id="horarios">
+            <div data-days="1,2,3,4,5"><dt>Lunes a viernes</dt><dd>8 a 20 h</dd></div>
+            <div data-days="6,0"><dt>Sábados y domingos</dt><dd>9 a 20 h</dd></div>
+            <div><dt>Brunch</dt><dd>Sáb y Dom, 10 a 15.30 h</dd></div>
+          </dl>
+        </div>
+
+        <div class="visit-block" data-reveal>
+          <h3 class="visit-block__label">Escribinos</h3>
+          <ul class="contact-links">
+            <li><a class="js-whatsapp" href="https://wa.me/5491100000000" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c-.2 2.9 3 6.2 6 6l.6-1.5-1.7-.8-.9.8c-.9-.4-1.9-1.3-2.3-2.3l.8-.9-.8-1.7-1.7.4z" fill="currentColor"/></svg>
+              <span>WhatsApp · <span class="js-telefono">+54 9 11 0000-0000</span></span></a></li>
+            <li><a class="js-instagram" href="https://www.instagram.com/moliendanorte.cafe/" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+              <span>Instagram · <span class="js-ig-handle">@moliendanorte.cafe</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pane pane--rosa visitanos__map">
+        <div class="map-frame" data-reveal>
+          <iframe class="map" id="mapa" title="Mapa: ubicación de Molienda Norte en Villa Crespo" width="800" height="600"
+                  data-src="https://www.google.com/maps?q=Juli%C3%A1n%20%C3%81lvarez%20702%2C%20Villa%20Crespo%2C%20CABA%2C%20Argentina&amp;output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <a class="btn btn--verde js-como-llegar" href="https://www.google.com/maps/dir/?api=1&amp;destination=Juli%C3%A1n%20%C3%81lvarez%20702%2C%20Villa%20Crespo%2C%20CABA" target="_blank" rel="noopener">Abrir en Google Maps <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER · cereza / verde ========== -->
+  <footer class="footer">
+    <div class="pane pane--cereza footer__top">
+      <p class="display footer__wordmark" aria-hidden="true">Molienda Norte</p>
+      <div class="footer__grid">
+        <div>
+          <p class="footer__label">Café de especialidad</p>
+          <p>Tostado en casa, en lotes chicos.<br>Villa Crespo, CABA.</p>
+        </div>
+        <div>
+          <p class="footer__label">Horarios</p>
+          <p>Lun a Vie 8–20 h<br>Sáb y Dom 9–20 h</p>
+        </div>
+        <div>
+          <p class="footer__label">Redes</p>
+          <ul class="footer__links">
+            <li><a class="js-instagram" href="https://www.instagram.com/moliendanorte.cafe/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a class="js-whatsapp" href="https://wa.me/5491100000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="pane pane--verde footer__bottom">
+      <p class="logo logo--footer"><span class="logo__a">Molienda</span><span class="logo__b">Norte</span></p>
+      <p class="footer__legal">© 2026 Molienda Norte</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante (mobile) -->
+  <a class="wa-float js-whatsapp" href="https://wa.me/5491100000000" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.6c-.2 2.9 3 6.2 6 6l.6-1.5-1.7-.8-.9.8c-.9-.4-1.9-1.3-2.3-2.3l.8-.9-.8-1.7-1.7.4z" fill="currentColor"/></svg>
+  </a>
+</body>
+</html>
